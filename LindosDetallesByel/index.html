@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lindos Detalles by Mel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://placehold.co/1920x1080');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .transition-all {
+            transition: all 0.3s ease;
+        }
+        
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body class="font-sans">
+    <!-- Header/Navbar -->
+    <header class="bg-white shadow-md">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-indigo-600">Lindos Detalles by Mel</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#inicio" class="text-gray-800 hover:text-indigo-600 transition-all">Inicio</a>
+                <a href="#productos" class="text-gray-800 hover:text-indigo-600 transition-all">Productos</a>
+                <a href="#sobre-nosotros" class="text-gray-800 hover:text-indigo-600 transition-all">Sobre Nosotros</a>
+                <a href="#contacto" class="text-gray-800 hover:text-indigo-600 transition-all">Contacto</a>
+            </div>
+            <button class="md:hidden focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero h-96 flex items-center justify-center text-white">
+        <div class="text-center px-4">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Lindos Detalles by Mel</h1>
+            <p class="text-xl md:text-2xl mb-8">Accesorios de resina personalizados</p>
+            <a href="#contacto" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-lg font-medium transition-all">Contáctanos</a>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+        <!-- Products Section -->
+        <section id="productos" class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-12">Nuestros Productos</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Product Card 1 -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition-all">
+                    <h3 class="text-xl font-semibold mb-2 cursor-pointer" onclick="toggleDetails('llaveros')">Llaveros Personalizados - $6.00</h3>
+                    <div id="llaveros" class="hidden">
+                        <img src="https://placehold.co/600x400" alt="Llaveros personalizados" class="w-full h-48 object-cover mb-4 rounded">
+                        <p class="text-gray-600">Llaveros únicos hechos a mano con resina.</p>
+                    </div>
+                </div>
+                
+                <!-- Product Card 2 -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition-all">
+                    <h3 class="text-xl font-semibold mb-2 cursor-pointer" onclick="toggleDetails('boligrafos')">Bolígrafos Personalizados - $11.00</h3>
+                    <div id="boligrafos" class="hidden">
+                        <img src="https://placehold.co/600x400" alt="Bolígrafos personalizados" class="w-full h-48 object-cover mb-4 rounded">
+                        <p class="text-gray-600">Bolígrafos únicos que destacan en cualquier escritorio.</p>
+                    </div>
+                </div>
+                
+                <!-- Product Card 3 -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition-all">
+                    <h3 class="text-xl font-semibold mb-2 cursor-pointer" onclick="toggleDetails('vasos')">Vasos Personalizados - $25.00 / $32.00</h3>
+                    <div id="vasos" class="hidden">
+                        <img src="https://placehold.co/600x400" alt="Vasos personalizados" class="w-full h-48 object-cover mb-4 rounded">
+                        <p class="text-gray-600">Vasos decorativos ideales para cualquier ocasión.</p>
+                        <p class="text-gray-600">Vaso Térmico Personalizado - $32.00</p>
+                        <p class="text-gray-600">Vaso Térmico Pequeño Personalizado - $25.00</p>
+                        <p class="text-gray-600">Termo Personalizado - $28.00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="sobre-nosotros" class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-12">Sobre Nosotros</h2>
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="md:w-1/2">
+                    <img src="https://placehold.co/800x600" alt="Equipo de Lindos Detalles" class="w-full rounded-lg shadow-md">
+                </div>
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-semibold mb-4">Nuestra Historia</h3>
+                    <p class="text-gray-700 mb-4">En Lindos Detalles by Mel, creamos accesorios de resina personalizados que reflejan tu estilo único. Cada pieza es hecha a mano con amor y dedicación.</p>
+                    <p class="text-gray-700">Nos especializamos en llaveros, vasos y bolígrafos personalizados, perfectos para regalar o para uso personal. ¡Descubre la magia de los detalles!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contacto" class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-12">Contacto</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4">Información de Contacto</h3>
+                    <p class="text-gray-700 mb-2"><span class="font-medium">Email:</span> lindosdetallesbymel@gmail.com</p>
+                    <p class="text-gray-700"><span class="font-medium">Instagram:</span> <a href="https://www.instagram.com/lindos.detalles.by.mel" class="text-indigo-600">lindos.detalles.by.mel</a></p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4">Formulario de Contacto</h3>
+                    <form id="contactForm" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-gray-700 mb-2">Nombre</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-600" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-700 mb-2">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-600" required>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-700 mb-2">Mensaje</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-600" required></textarea>
+                        </div>
+                        <button type="submit" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-lg font-medium transition-all w-full">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <p class="text-gray-400">© 2023 Lindos Detalles by Mel. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.querySelector('button').addEventListener('click', function() {
+            const nav = document.querySelector('.hidden.md\\:flex');
+            nav.classList.toggle('hidden');
+            nav.classList.toggle('flex');
+            nav.classList.toggle('flex-col');
+            nav.classList.toggle('absolute');
+            nav.classList.toggle('top-16');
+            nav.classList.toggle('right-6');
+            nav.classList.toggle('bg-white');
+            nav.classList.toggle('p-4');
+            nav.classList.toggle('rounded-lg');
+            nav.classList.toggle('shadow-lg');
+            nav.classList.toggle('z-50');
+        });
+
+        // Toggle product details
+        function toggleDetails(product) {
+            const details = document.getElementById(product);
+            details.classList.toggle('hidden');
+        }
+
+        // Form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Gracias por tu mensaje. Nos pondremos en contacto contigo pronto.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

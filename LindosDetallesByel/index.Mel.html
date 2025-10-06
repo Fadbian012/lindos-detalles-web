@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lindos Detalles by Mel: Accesorios de resina personalizados como llaveros, bolígrafos y vasos. Hechos a mano con amor.">
+    <meta property="og:title" content="Lindos Detalles by Mel">
+    <meta property="og:description" content="Accesorios únicos de resina personalizados.">
+    <meta property="og:image" content="Melany.PNG">
+    <title>Lindos Detalles by Mel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('Melany.PNG');
+            background-size: cover;
+            background-position: center;
+            background-color: #d1fae5; /* Fallback light green color if image fails */
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .transition-all {
+            transition: all 0.3s ease;
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Light green theme overrides */
+.bg-primary {
+  background-color: #10b981; /* Green-500 for buttons */
+}
+
+.text-primary {
+  color: #059669; /* Green-600 for accents */
+}
+
+.hover-primary:hover {
+  background-color: #059669; /* efecto hover verde más oscuro */
+}
+
+.border-primary {
+  border: 1px solid #86efac; /* Green-300 */
+}
+
+.ring-primary {
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.5); /* simulación de ring-green-500 */
+}
+
+/* ==== Decoración de flores y brillitos ==== */
+.flores-deco {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Flores y decoraciones flotantes */
+.flores-deco::before,
+.flores-deco::after {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.8;
+  animation: float 12s infinite ease-in-out;
+  z-index: 0;
+}
+
+/* Flor izquierda */
+.flores-deco::before {
+  background-image: url('flores1.png');
+  top: 5%;
+  left: -40px;
+}
+
+/* Flor derecha */
+.flores-deco::after {
+  background-image: url('flores2.png');
+  bottom: 10%;
+  right: -40px;
+}
+
+/* Animación suave de movimiento */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+/* Opcional: partículas pequeñas de brillo */
+.flores-deco .brillitos {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.flores-deco .brillitos span {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: radial-gradient(white, transparent);
+  border-radius: 50%;
+  opacity: 0.6;
+  animation: sparkle 5s infinite ease-in-out;
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 0.2; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.5); }
+}
+
+
+
+    </style>
+</head>
+<body class="font-sans bg-green-50 text-gray-800"> <!-- Light green background for body -->
+    <!-- Header/Navbar -->
+<header class="bg-white shadow-md fixed w-full z-50">
+  <nav class="container mx-auto px-6 py-2 flex justify-between items-center">
+    <div class="flex items-center space-x-3">
+      <img src="WhatsApp_Image_2025-10-06_at_12.33.33_AM-removebg-preview.png" alt="Logo Lindos Detalles" style="width:50px; height:auto;">
+      <span class="text-xl md:text-2xl font-bold text-green-600">Lindos Detalles by Mel</span>
+    </div>
+    <div id="nav-menu" class="hidden md:flex space-x-8">
+      <a href="#inicio" class="text-gray-800 hover:text-green-600 transition-all">Inicio</a>
+      <a href="#productos" class="text-gray-800 hover:text-green-600 transition-all">Productos</a>
+      <a href="#flores" class="text-gray-800 hover:text-green-600 transition-all">Flores de Mel</a>
+      <a href="#sobre-nosotros" class="text-gray-800 hover:text-green-600 transition-all">Sobre Nosotros</a>
+      <a href="#contacto" class="text-gray-800 hover:text-green-600 transition-all">Contacto</a>
+    </div>
+    <button id="mobile-toggle" class="md:hidden focus:outline-none" aria-label="Toggle menu">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+    </button>
+  </nav>
+</header>
+
+
+
+
+            <div id="nav-menu" class="hidden md:flex space-x-8">
+                <a href="#inicio" class="text-gray-800 hover:text-green-600 transition-all">Inicio</a> <!-- Green hover -->
+                <a href="#productos" class="text-gray-800 hover:text-green-600 transition-all">Productos</a>
+                <a href="#flores" class="text-gray-800 hover:text-green-600 transition-all">Flores de Mel</a> <!-- New nav link -->
+                <a href="#sobre-nosotros" class="text-gray-800 hover:text-green-600 transition-all">Sobre Nosotros</a>
+                <a href="#contacto" class="text-gray-800 hover:text-green-600 transition-all">Contacto</a>
+            </div>
+            <button id="mobile-toggle" class="md:hidden focus:outline-none" aria-label="Toggle menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu-overlay" class="md:hidden hidden fixed inset-0 bg-black bg-opacity-50 z-40" onclick="toggleMobileMenu()"></div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero h-96 flex items-center justify-center text-white pt-16"> <!-- Light green fallback -->
+        <div class="text-center px-4">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Lindos Detalles by Mel</h1>
+            <p class="text-xl md:text-2xl mb-8">Accesorios de resina personalizados</p>
+            <a href="#contacto" class="bg-green-700 hover:bg-green-800 text-white px-6 py-3 rounded-lg font-medium transition-all">Contáctanos</a>
+            
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-12">
+        <!-- Products Section -->
+        <section id="productos" class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-12 text-green-700">Nuestros Productos</h2> <!-- Green text -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"> <!-- Adjusted grid for more cards: 1-2-3 cols responsive -->
+                <!-- Product Card 1: Llaveros -->
+<div class="service-card bg-white p-6 rounded-lg shadow-md transition-all">
+  <img src="WhatsApp Image 2025-10-05 at 10.06.42 PM.jpeg" alt="Llaveros personalizados de resina hechos a mano" class="w-full h-48 object-cover mb-4 rounded">
+  <h3 class="text-xl font-semibold text-green-600 mb-2">Llaveros Personalizados - $6.00</h3>
+  <p class="text-gray-600">Llaveros únicos hechos a mano con resina.</p>
+</div>
+
+<!-- Product Card 2: Bolígrafos -->
+<div class="service-card bg-white p-6 rounded-lg shadow-md transition-all">
+  <img src="WhatsApp Image 2025-10-05 at 9.55.23 PM (3).jpeg" alt="Bolígrafos personalizados de resina para escritorio" class="w-full h-48 object-cover mb-4 rounded">
+  <h3 class="text-xl font-semibold text-green-600 mb-2">Bolígrafos Personalizados - $11.00</h3>
+  <p class="text-gray-600">Bolígrafos únicos que destacan en cualquier escritorio.</p>
+</div>
+
+                
+                <!-- New Product Card 3: Vaso Térmico Personalizado -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition-all">
+                    <img src="WhatsApp Image 2025-10-05 at 9.55.23 PM (1).jpeg" alt="Vaso Térmico Personalizado de resina" class="w-full h-48 object-cover mb-4 rounded">
+                    <h3 class="text-xl font-semibold mb-2 text-green-600">Vaso Térmico Personalizado - $32.00</h3>
+                    <p class="text-gray-600">Vasos decorativos ideales para cualquier ocasión.</p>
+                </div>
+                
+                <!-- New Product Card 4: Vaso Térmico Pequeño Personalizado -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition-all">
+                    <img src="WhatsApp Image 2025-10-05 at 9.55.23 PM.jpeg" alt="Vaso Térmico Pequeño Personalizado de resina" class="w-full h-48 object-cover mb-4 rounded">
+                    <h3 class="text-xl font-semibold mb-2 text-green-600">Vaso Térmico Pequeño Personalizado - $25.00</h3>
+                    <p class="text-gray-600">Vasos decorativos ideales para cualquier ocasión.</p>
+                </div>
+                
+                <!-- New Product Card 5: Termo Personalizado -->
+                <div class="service-card bg-white p-6 rounded-lg shadow-md transition-all">
+                    <img src="WhatsApp Image 2025-10-05 at 9.55.23 PM (2).jpeg" alt="Termo Personalizado de resina" class="w-full h-48 object-cover mb-4 rounded">
+                    <h3 class="text-xl font-semibold mb-2 text-green-600">Termo Personalizado - $28.00</h3>
+                    <p class="text-gray-600">Vasos decorativos ideales para cualquier ocasión.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Section: Flores de Mel limpia piapas -->
+        <section id="flores" class="flores-deco mb-16 relative">
+
+<img src="Pastel Blooms in Soft Harmony.png" alt="" class="absolute top-0 left-0 w-40 opacity-80 pointer-events-none select-none">
+<img src="brillitos-deco.png" alt="" class="absolute bottom-0 right-0 w-40 opacity-70 pointer-events-none select-none">
+
+
+<div class="brillitos">
+  <span style="top:10%; left:20%; animation-delay:0s;"></span>
+  <span style="top:40%; left:70%; animation-delay:1s;"></span>
+  <span style="top:80%; left:50%; animation-delay:2s;"></span>
+  <span style="top:60%; left:10%; animation-delay:3s;"></span>
+</div>
+
+
+
+            <h2 class="text-3xl font-bold text-center mb-12 text-green-700">Flores de limpia pipas</h2> <!-- Green text -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"> <!-- Grid for 7 items: responsive -->
+                <!-- Item 1 -->
+                <div class="bg-white p-4 rounded-lg shadow-md text-center transition-all hover:shadow-lg">
+                    <img src="WhatsApp Image 2025-10-05 at 5.24.46 PM.jpeg" alt="Producto 1 de Flores de Mel" class="w-full h-48 object-cover rounded mb-2">
+                    <p class="text-lg font-semibold text-green-600">$12.00</p> <!-- Placeholder price -->
+                </div>
+                
+                <!-- Item 2 -->
+                <div class="bg-white p-4 rounded-lg shadow-md text-center transition-all hover:shadow-lg">
+                    <img src="WhatsApp Image 2025-10-05 at 5.24.46 PM (1).jpeg" alt="Producto 2 de Flores de Mel" class="w-full h-48 object-cover rounded mb-2">
+                    <p class="text-lg font-semibold text-green-600">$10.00</p>
+                </div>
+                
+                <!-- Item 3 -->
+                <div class="bg-white p-4 rounded-lg shadow-md text-center transition-all hover:shadow-lg">
+                    <img src="WhatsApp Image 2025-10-05 at 5.24.47 PM.jpeg" alt="Producto 3 de Flores de Mel" class="w-full h-48 object-cover rounded mb-2">
+                    <p class="text-lg font-semibold text-green-600">$22.00</p>
+                </div>
+                
+                <!-- Item 4 -->
+                <div class="bg-white p-4 rounded-lg shadow-md text-center transition-all hover:shadow-lg">
+                    <img src="WhatsApp Image 2025-10-05 at 5.24.47 PM (1).jpeg" alt="Producto 4 de Flores de Mel" class="w-full h-48 object-cover rounded mb-2">
+                    <p class="text-lg font-semibold text-green-600">$18.00</p>
+                </div>
+                
+                <!-- Item 5 -->
+                <div class="bg-white p-4 rounded-lg shadow-md text-center transition-all hover:shadow-lg">
+                    <img src="WhatsApp Image 2025-10-05 at 5.24.47 PM (2).jpeg" alt="Producto 5 de Flores de Mel" class="w-full h-48 object-cover rounded mb-2">
+                    <p class="text-lg font-semibold text-green-600">$12.00</p>
+                </div>
+                
+                <!-- Item 6 -->
+                <div class="bg-white p-4 rounded-lg shadow-md text-center transition-all hover:shadow-lg">
+                    <img src="WhatsApp Image 2025-10-05 at 5.24.47 PM (3).jpeg" alt="Producto 6 de Flores de Mel" class="w-full h-48 object-cover rounded mb-2">
+                    <p class="text-lg font-semibold text-green-600">$24.00</p>
+                </div>
+                
+                <!-- Item 7 -->
+                <div class="bg-white p-4 rounded-lg shadow-md text-center transition-all hover:shadow-lg">
+                    <img src="WhatsApp Image 2025-10-05 at 5.26.17 PM.jpeg" alt="Producto 7 de Flores de Mel" class="w-full h-48 object-cover rounded mb-2">
+                    <p class="text-lg font-semibold text-green-600">$48.50</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="sobre-nosotros" class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-12 text-green-700">Sobre Nosotros</h2> <!-- Green text -->
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="md:w-1/2">
+                    <img src="Melany.PNG.png" alt="Equipo de Lindos Detalles by Mel creando accesorios de resina" class="w-full rounded-lg shadow-md">
+                </div>
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-semibold mb-4 text-green-600">Nuestra Historia</h3> <!-- Green text -->
+                    <p class="text-gray-700 mb-4">En Lindos Detalles by Mel, no solo creamos accesorios, creamos momentos llenos de magia. Cada pieza nace de la pasión, la creatividad y el amor por los pequeños detalles que hacen grande cualquier ocasión.
+                    Cada accesorio de resina es cuidadosamente hecho a mano, reflejando tu estilo único y tu esencia. Nos especializamos en llaveros, vasos y bolígrafos personalizados, ideales para regalar, sorprender o simplemente consentirte.</p>
+                    <p class="text-gray-700">Pero eso no es todo. También damos vida a hermosas flores hechas con limpia pipas, creadas totalmente a gusto de cada persona. Colores, formas y estilos únicos que transmiten alegría, dulzura y dedicación en cada pétalo.
+
+                     Porque en Lindos Detalles by Mel, creemos que un detalle hecho con amor puede cambiar un día entero.
+                     Descubre la magia de los detalles y déjate enamorar por nuestras creaciones.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section - Now Social Networks -->
+        <section id="contacto" class="mb-16">
+            <h2 class="text-3xl font-bold text-center mb-12 text-green-700">Nuestras Redes Sociales</h2> <!-- Green text -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4 text-green-600">Información de Contacto</h3> <!-- Green text -->
+                    <p class="text-gray-700 mb-2"><span class="font-medium">Email:</span> lindosdetallesbymel@gmail.com</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-4 text-green-600">Síguenos en Redes</h3> <!-- Green text -->
+                    <div class="space-y-4">
+                        <p class="text-gray-700">
+                            <span class="font-medium">WhatsApp:</span> 
+                            <a href="https://wa.me/66554401?text=Hola%20Lindos%20Detalles" class="text-green-600 hover:underline" target="_blank" rel="noopener">Envíanos un mensaje</a> <!-- Placeholder: Reemplaza TUNUMERO con tu número, ej. 521234567890 -->
+                        </p>
+                        <p class="text-gray-700">
+                            <span class="font-medium">Instagram:</span> 
+                            <a href="https://www.instagram.com/lindos.detalles.by.mel" class="text-green-600 hover:underline" target="_blank" rel="noopener">lindos.detalles.by.mel</a>
+                        </p>
+                        <p class="text-gray-700">
+                            <span class="font-medium">TikTok:</span> 
+                            <a href="https://www.tiktok.com/@lindos.detalles.by.mel_?_t=ZM-90JUmCabq2e&_r=1" class="text-green-600 hover:underline" target="_blank" rel="noopener">lindosdetallesbymel</a> <!-- Placeholder: Agrega tu enlace real -->
+                        </p>
+                        <p class="text-gray-700">
+                            <span class="font-medium">Facebook:</span> 
+                            <a href="https://www.facebook.com/share/1B7LgbCvYY/" class="text-green-600 hover:underline" target="_blank" rel="noopener">Lindos Detalles by Mel</a> <!-- Placeholder: Agrega tu enlace real -->
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-green-800 text-white py-8"> <!-- Light green footer -->
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <p class="text-green-200">© 2023 Lindos Detalles by Mel. Todos los derechos reservados.</p> <!-- Green text -->
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const nav = document.getElementById('nav-menu');
+            const button = document.getElementById('mobile-toggle');
+            const overlay = document.getElementById('mobile-menu-overlay');
+            
+            nav.classList.toggle('hidden');
+            nav.classList.toggle('flex');
+            nav.classList.toggle('flex-col');
+            nav.classList.toggle('absolute');
+            nav.classList.toggle('top-16');
+            nav.classList.toggle('right-6');
+            nav.classList.toggle('bg-white');
+            nav.classList.toggle('p-4');
+            nav.classList.toggle('rounded-lg');
+            nav.classList.toggle('shadow-lg');
+            nav.classList.toggle('z-50');
+            nav.classList.toggle('space-y-4');
+            nav.classList.toggle('space-x-0');
+            
+            overlay.classList.toggle('hidden');
+        }
+        
+        document.getElementById('mobile-toggle').addEventListener('click', toggleMobileMenu);
+
+        // Toggle product details with ARIA updates (only for llaveros and boligrafos)
+        function toggleDetails(product) {
+            const details = document.getElementById(product);
+            const button = details.previousElementSibling; // The h3
+            const isHidden = details.classList.contains('hidden');
+            
+            details.classList.toggle('hidden');
+            button.setAttribute('aria-expanded', !isHidden);
+        }
+    </script>
+</body>
+</html>
